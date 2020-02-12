@@ -52,7 +52,7 @@
 * BLEU 구현방식에 관한 [링크](https://donghwa-kim.github.io/BLEU.html)
 * NMT 구현 코드가 있다는 [링크](https://kh-kim.gitbooks.io/pytorch-natural-language-understanding/content/neural-machine-translation/code.html)
 
-* 영서 언니가 정리해 준 내용 및 [위키독스 링크](https://wikidocs.net/22592)
+* [위키독스 링크](https://wikidocs.net/22592)
 
 단어 분리(Subword segmenation) 작업은 하나의 단어는 의미있는 여러 내부 단어들(subwords)의 조합으로 구성된 경우가 많기 때문에, 단어를 여러 단어로 분리해서 단어를 이해해보겠다는 의도를 가진 전처리 작업이다. 단어 분리는 기계가 아직 배운 적이 없는 단어에 대해 어느 정도 대처할 수 있도록 하며, 기계 번역 등에서 주요 전처리로 사용되고 있다. 대표적인 단어 분리 토크나이저로 BPE(Byte Pair Encoding) 알고리즘과 실무에서 사용할 수 있는 단어 분리 토크나이저 구현체인 센텐스피스(Sentencepiece)가 있다.
 
