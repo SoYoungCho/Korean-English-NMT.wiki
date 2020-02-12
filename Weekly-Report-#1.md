@@ -8,7 +8,7 @@
     2) 데이터 단위 : Subword Tokenization - BPE, SentencePiece
     3) 전처리 : Parallel Corpus Filtering 모듈(박찬준), 글자수 80 글자 미만 이런 제한
 
-
+---
 ### 2월 11일 (화)
 
 * 전처리 공부 팀 / 코드 수정 팀 나누었다.
@@ -43,3 +43,23 @@
 
 2. 여러 문장이 같이 묶여 있는 경우, : 와 ; 로 연결된 긴 문장의 경우 처리 방법?
   ==> 코드로 구분하기에 예외사항이 많기에 단어 / 글자 수로 제한을 두어 전처리 할 듯.
+---
+### 2월 12일 (수)
+
+* 데이터 10만개, Pytorch tutorial 로 돌린 결과 약 10시간 소요, but 성능 아예 안 나옴. 
+-> 코드의 한계 같음. loss 약 7, 하지만 BLEU와 같은 다른 평가 지표 사용 필요할듯.
+
+* BLEU 구현방식에 관한 [링크](https://donghwa-kim.github.io/BLEU.html)
+* NMT 구현 코드가 있다는 [링크](https://kh-kim.gitbooks.io/pytorch-natural-language-understanding/content/neural-machine-translation/code.html)
+
+* 영서 언니가 정리해 준 내용 및 [위키독스 링크](https://wikidocs.net/22592)
+
+단어 분리(Subword segmenation) 작업은 하나의 단어는 의미있는 여러 내부 단어들(subwords)의 조합으로 구성된 경우가 많기 때문에, 단어를 여러 단어로 분리해서 단어를 이해해보겠다는 의도를 가진 전처리 작업이다. 단어 분리는 기계가 아직 배운 적이 없는 단어에 대해 어느 정도 대처할 수 있도록 하며, 기계 번역 등에서 주요 전처리로 사용되고 있다. 대표적인 단어 분리 토크나이저로 BPE(Byte Pair Encoding) 알고리즘과 실무에서 사용할 수 있는 단어 분리 토크나이저 구현체인 센텐스피스(Sentencepiece)가 있다.
+
+*BPE  
+BPE을 요약하면, 글자(charcter) 단위에서 점차적으로 단어 집합(vocabulary)을 만들어 내는 Bottom up 방식의 접근을 사용한다.
+우선 훈련 데이터에 있는 단어들을 모든 글자(chracters) 또는 유니코드(unicode) 단위로 단어 집합(vocabulary)를 만들고, 가장 많이 등장하는 유니그램을 하나의 유니그램으로 통합한다.
+
+*Sentencepiece  
+결론적으로 실무에서 단어 분리를 위해서 어떤 구현체를 사용해야 하냐고 묻는다면, 구글의 센텐스피스(Sentencepiece)를 사용한다.센텐스피스는 사전 토큰화 작업없이 단어 분리 토큰화를 수행하므로 언어에 종속되지 않는다.
+
