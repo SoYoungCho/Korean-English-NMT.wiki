@@ -78,7 +78,6 @@
 * [핑퐁 전처리 게시물](https://blog.pingpong.us/tokenizer/#4-discussion) 참고함 -> BPE VS MECAB VS SENTENCEPIECE
   + SentencePiece 쪽으로 할 듯.
   + SentencePiece는 신조어에 강하고 매우 빠름. unknown 토큰 처리에 좋다 (빈도 기반)
-ㅇㅇㅇㅇㅇ
   + mecab은 사전이 있고 형태소 기반이기에 의미 파악 잘함. but 신조어에 약함.
 
 * 한글을 subword tokenize하면 영어는 어떻게 같이 들어가는지?
@@ -90,4 +89,4 @@
 
 * src_vocab, tar_vocab 으로 넣어서 하는 NMT 코드 (kh-kim 글 - simple nmt) 돌려보기 (dataloader 부분)
 (데이터 어떻게 들어가는지 알기 위함)
-* 
+* jointly aligning ~ 논문 읽어보겠다
