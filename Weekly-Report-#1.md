@@ -92,3 +92,4 @@
 * src_vocab, tar_vocab 으로 넣어서 하는 NMT 코드 (kh-kim 글 - simple nmt) 돌려보기 (dataloader 부분)
 (데이터 어떻게 들어가는지 알기 위함)
 * jointly aligning ~ 논문 읽어보겠다
+* 데이터 전처리에 필요한 rule 추가하기(ex. 번역이 안된 문장 제거 등)
