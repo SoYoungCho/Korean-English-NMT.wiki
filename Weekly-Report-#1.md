@@ -74,7 +74,7 @@
 ---
 ### 2월 13일 (목) 오프라인
 
-* 반복 , 엉뚱한 말 번역 -> 전처리와 후처리
+* NMT에서 반복 , 엉뚱한 말 번역의 문제 -> 전처리와 후처리
 * [핑퐁 전처리 게시물](https://blog.pingpong.us/tokenizer/#4-discussion) 참고함 -> BPE VS MECAB VS SENTENCEPIECE
   + SentencePiece 쪽으로 할 듯.
   + SentencePiece는 신조어에 강하고 매우 빠름. unknown 토큰 처리에 좋다 (빈도 기반)
@@ -84,3 +84,9 @@
   + 한글, 영어 둘 다 같이 분리. 분리 후 one-hot 인코딩으로 된 벡터들이 인풋으로 들어가는듯?
 * SentencePiece README 보는데 MECAB과 함께 사용할 수 있나? Pre-tokenization (Moses tokenizer/MeCab/KyTea) is not always required. 이렇게 적혀 있어서.
   + YES. 같이 사용 하면 성능 더 높게 나온다고 함 (BCJ님 논문)
+
+---
+
+* src_vocab, tar_vocab 으로 넣어서 하는 NMT 코드 (kh-kim 글 - simple nmt) 돌려보기 (dataloader 부분)
+(데이터 어떻게 들어가는지 알기 위함)
+* 
