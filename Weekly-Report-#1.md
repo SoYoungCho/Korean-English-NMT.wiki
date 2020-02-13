@@ -78,6 +78,8 @@
 * [핑퐁 전처리 게시물](https://blog.pingpong.us/tokenizer/#4-discussion) 참고함 -> BPE VS MECAB VS SENTENCEPIECE
   + SentencePiece 쪽으로 할 듯.
   + SentencePiece는 신조어에 강하고 매우 빠름. unknown 토큰 처리에 좋다 (빈도 기반)
+    -> think) mecab과의 눈에 띄는 차이는 사전의 유무인 것 같음. 
+    -> think) train하는 데이터의 양이 많아진다면 mecab과 비슷한 성능을 내지 않을까 생각.
   + mecab은 사전이 있고 형태소 기반이기에 의미 파악 잘함. but 신조어에 약함.
 
 * 한글을 subword tokenize하면 영어는 어떻게 같이 들어가는지?
