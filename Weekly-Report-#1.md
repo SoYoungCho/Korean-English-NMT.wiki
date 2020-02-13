@@ -97,3 +97,5 @@
 * 데이터 전처리에 필요한 rule 추가하기 (ex. 번역이 안된 문장 제거 등)  
 * 데이터셋의 과도한 공백 -> strip()으로 앞뒤 공백 제거하자  
 * 특수 문자 처리 고민 (.!? 등)  
+* Parallel Corpus Filtering 에 대해 공부 (BCJ님 논문 참고)
+* Mecab + SentencePiece 함께 사용할 수 있는 방법 공부해보기 (어디 단계에서 적용되는지)
