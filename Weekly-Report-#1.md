@@ -56,7 +56,7 @@
 
 * BPE 코드 돌린 결과 데이터셋 크면 어느정도 성능 나옴.
 
-* SentencePiece 참고 [링크](https://github.com/google/sentencepiece)
+* SentencePiece(Word Piece Model) 참고 [링크](https://github.com/google/sentencepiece)
  
 * 참고! (추후 진행) location base attention이 긴 문장에 대해서도 성능이 좋다고 함.
 
