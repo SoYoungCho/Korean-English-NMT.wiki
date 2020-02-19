@@ -6,6 +6,7 @@
 
 ![](https://blobscdn.gitbook.com/v0/b/gitbook-28427.appspot.com/o/assets%2F-LFzjkZt6ljMBd4YGVCn%2F-LX4NCwvtTXyg_vzXhF0%2F-LX4NFYcg61C-wCuPYkP%2F14-01-01.png?generation=1548425966124467&alt=media)
 
-  + 위 사진의 **4. 미니배치 구성**에서 배치 내 문장 길이를 통일해주는 것이 시간을 최소화할 수 있는 방법이라고 하는데,
-그럼 1 에폭이 끝난 후 데이터를 랜덤으로 shuffle 할 때 길이에 제한을 두고 비슷한 길이 내에서 shuffle 하는 걸까?
+  + 위 사진의 **4. 미니배치 구성**에서 배치 내 문장 길이를 통일해주는 것이 시간을 최소화할 수 있는 방법이다.
+(예) 단어 개수가 5인 문장 & 단어 개수가 70인 문장이 같은 미니배치에 포함되면, 단어 개수가 5인 것은 65번의 time step을 더 돌게 되어 비효율적. 
+  + 그럼 1 epoch 이 끝난 후 데이터를 랜덤으로 shuffle 해 미니배치를 구성할 때, 문장 길이에 제한을 두고 비슷한 길이의 문장끼리 shuffle 해야 하는 걸까? (예) 길이 4~5인 것들 안에서 shuffle 해야되는걸까? 이 부분 더 공부해보기. 
  
