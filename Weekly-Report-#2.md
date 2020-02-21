@@ -47,7 +47,10 @@ sentencepiece 사용하여 분절.
 ![](https://postfiles.pstatic.net/MjAyMDAyMjFfMTU2/MDAxNTgyMjcxMjE0NzEz.2nebRagz41F_F1XKKpMdyEObpgSo7rS5aWOgvr32UyUg.iIX_HMHbKzWYdH0B56k8binVJxkIp6omZzW5Bw-rOgAg.PNG.wazoskee/image.png?type=w773)
 
 * Embedding Size Rule
+  + nn.embedding의 두 번째 인수(embedding_dim(=word_vec_dim))
   + [여기](https://developers.googleblog.com/2017/11/introducing-tensorflow-feature-columns.html)에 자세히 설명되어있음.
+  + number_of_categories = vocabulary size
+  + 왜 1/4승?
 <img width="515" alt="20200221_181751" src="https://user-images.githubusercontent.com/37138563/75021015-1679bc00-54d7-11ea-9302-ca820206eb4e.png">
 
 * 추후에 고려하면 좋을 것 같은 방법  
