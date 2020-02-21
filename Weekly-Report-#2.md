@@ -49,5 +49,4 @@ sentencepiece 사용하여 분절.
 
 * 추후에 고려하면 좋을 것 같은 방법
 : [Gluon으로 만나는 영한기계번역_전희원.pdf](http://freesearch.pe.kr/wp-content/uploads/Gluon%EC%9C%BC%EB%A1%9C-%EB%A7%8C%EB%82%98%EB%8A%94-%EC%98%81%ED%95%9C%EA%B8%B0%EA%B3%84%EB%B2%88%EC%97%AD_%EC%A0%84%ED%9D%AC%EC%9B%90.pdf)에 나오는 영어-한국어를 함께 쌍을 이루어 학습을 시키는 방법 (아래 참고)
-![]
-(Uploading 20200221_175616.png…)
+![Uploading 20200221_175616.png…]()
