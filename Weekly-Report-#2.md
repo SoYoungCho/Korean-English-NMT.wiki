@@ -20,6 +20,8 @@
 
 ## 2월 21일 (금)
 
+#### 한글 데이터 정제 및 분절
+
 1. MeCab을 이용해 조사를 제거하여 vocabulary 사전 구축
 2. 구축한 사전을 이용해 sentencepiece 적용하여 단어를 분절하였다. 
 
@@ -28,3 +30,11 @@
 1. vocab 사전 구축할 때 **조사**만 제거했는데, 사전 구축할 때 또 삭제할 형태소가 있을까?
 2. vocabulary size 도 잘 정해주어야 할 듯. 너무 많아도 오버피팅 날 수 있을 것 같다.
 
+#### 영어 데이터 정제 및 분절
+
+sentencepiece 사용하여 분절.
+
+#### seq2seq 시작!
+
+* [김기현님의 seq2seq 코드](https://github.com/kh-kim/simple-nmt/blob/master/simple_nmt/seq2seq.py) 공부.
+* embedding 어떻게 이루어지는지 
