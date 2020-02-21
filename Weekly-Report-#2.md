@@ -17,3 +17,14 @@
   + padding을 처음에 1로 설정해주었기 때문에 아래와 같이 길이를 맞춰주기 위해 src와 tgt 각각의 긴 문장에 대해서 1로 채워졌음을 알 수 있다.   
 
 ![](https://postfiles.pstatic.net/MjAyMDAyMTlfMTgx/MDAxNTgyMTA1ODMxMzc5.LSJAu12vXqh676AYYhO9-VAqcz_tVQgkYZZ7XhZjPeMg.RG_af9qLjoofyALIv17oHnnh3RubmxBF-3srOhErBfUg.PNG.wazoskee/image.png?type=w773)
+
+## 2월 21일 (금)
+
+1. MeCab을 이용해 조사를 제거하여 vocabulary 사전 구축
+2. 구축한 사전을 이용해 sentencepiece 적용하여 단어를 분절하였다. 
+
+* 고민해 볼 것! 
+
+1. vocab 사전 구축할 때 **조사**만 제거했는데, 사전 구축할 때 또 삭제할 형태소가 있을까?
+2. vocabulary size 도 잘 정해주어야 할 듯. 너무 많아도 오버피팅 날 수 있을 것 같다.
+
