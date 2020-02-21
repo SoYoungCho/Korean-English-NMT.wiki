@@ -37,4 +37,11 @@ sentencepiece 사용하여 분절.
 #### seq2seq 시작!
 
 * [김기현님의 seq2seq 코드](https://github.com/kh-kim/simple-nmt/blob/master/simple_nmt/seq2seq.py) 공부.
-* embedding 어떻게 이루어지는지 
+* embedding 어떻게 이루어지는지
+  + nn.embedding(input size, dim_size) 사용할 듯.
+  
+
+![](https://postfiles.pstatic.net/MjAyMDAyMjFfMTgy/MDAxNTgyMjcxMTU5NjM1.JxKjOHHg_Tcz_bXHHkiFufx0exGO5TTAcYU2pmN8NLQg.gdWZ48_aPv7qVIQA7YKHK5rzzWI4m2GqwpRuH0vJROkg.PNG.wazoskee/image.png?type=w773)
+![](https://postfiles.pstatic.net/MjAyMDAyMjFfMjg0/MDAxNTgyMjcxMTc0OTY2.8Nzf5Xd0UOTwko4_U7Ezlfsj1oPgFDzVo07i4sjXcwEg.mvNuuzuZeKYvp0NPhtnTyJLiyz_o8TKPUbMW-nDdW9wg.PNG.wazoskee/image.png?type=w773)
+![](https://postfiles.pstatic.net/MjAyMDAyMjFfMTE0/MDAxNTgyMjcxMTg2ODM5.WlqIXzM1eG9Kk6eI7DF-vJFg0EvHxe54L0tPdB9a9Icg.elUvDAqjwXTThF0BrXm0m572ZFIOw6Cn1grLSjHXzukg.PNG.wazoskee/image.png?type=w773)
+![](https://postfiles.pstatic.net/MjAyMDAyMjFfMTU2/MDAxNTgyMjcxMjE0NzEz.2nebRagz41F_F1XKKpMdyEObpgSo7rS5aWOgvr32UyUg.iIX_HMHbKzWYdH0B56k8binVJxkIp6omZzW5Bw-rOgAg.PNG.wazoskee/image.png?type=w773)
