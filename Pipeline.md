@@ -22,12 +22,12 @@
 
 * 한국어는 형태가 다양한 교착어라는 특징 고려
 
-1. vocabulary 구성  
-  * 형태소분석 후 이용 조사 제거 (BCJ님 논문 참고, Mecab 사용)
+* 1. vocabulary 구성  
+  + 형태소분석 후 이용 조사 제거 (BCJ님 논문 참고, Mecab 사용)
  
-2. 실제 학습시  
-  * 만들어 놓은 vocabulary 를 이용하여 sentencepiece 이용 tokenize
-  * input으로 들어가는 한글 데이터셋은 조사 제거하지 않은 것.? 
+* 2. 실제 학습시  
+  + 만들어 놓은 vocabulary 를 이용하여 sentencepiece 이용 tokenize
+  + input으로 들어가는 한글 데이터셋은 조사 제거하지 않은 것.? 
 
 * 조사 제거 후 sentencepiece 적용하여 배치 별 문장이 벡터로 출력되도록 하는 것까지 완료.  simple-nmt 폴더 load.py  
 (이 때 토큰은 각 각 다른 인덱스로 표현됨. 같은 토큰에 대해서는 다른 배치에서도 같은 인덱스로 인덱싱 된다)  
