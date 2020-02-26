@@ -22,10 +22,10 @@
 
 * 한국어는 형태가 다양한 교착어라는 특징 고려
 
-* 1. vocabulary 구성  
+* vocabulary 구성  
   + 형태소분석 후 이용 조사 제거 (BCJ님 논문 참고, Mecab 사용)
  
-* 2. 실제 학습시  
+* 실제 학습시  
   + 만들어 놓은 vocabulary 를 이용하여 sentencepiece 이용 tokenize
   + input으로 들어가는 한글 데이터셋은 조사 제거하지 않은 것.? 
 
