@@ -28,28 +28,28 @@ pre-trained 임베딩? vs 코퍼스로 하는 nn.Embedding
 
 #### embedding
 
-입력 : one-hot encoding (아래)
+입력 : one-hot encoding (아래)  
 1 X vocab_size * vocab_size X word_vec_dim ==> 해당 단어에 대한 임베딩 벡터
 
-nn.Embedding(input_size, word_vec_dim)
-input_size : len(loader.src.vocab)
+nn.Embedding(input_size, word_vec_dim)  
+input_size : len(loader.src.vocab)  
 wor_vec_dim : 사용자 정의
 
 #### word2vec 단점 
-word2vec은 skip-gram 기반. 중심 벡터가 더 많이 조회되는 것이 skip-gram인데, 단점이 있다면 윈도우를 최대 5개 정도 할 수 있음.
+word2vec은 skip-gram 기반. 중심 벡터가 더 많이 조회되는 것이 skip-gram인데, 단점이 있다면 윈도우를 최대 5개 정도 할 수 있음.  
 즉, 모든 단어를 고려하지 않기에 성능이 떨어질 수 있음.
 
 그런데 우리는 그냥 쓸 까 함.
 
-#### encoder 부분 코드 이해 함. 
-#### attention 부분에서는 dot product 가 아니라 general 방식으로 구현 되어 있음 (업데이트 가능한 가중치 행렬 W이 있음)
-* Linear 하는 이유 -> 가중치 행렬을 곱해서 attention score를 구하기 위해 (h_target^tgt (디코더 timestep에서의 히든 벡터), W)
+#### encoder 부분 코드 이해 함.   
+#### attention 부분에서는 dot product 가 아니라 general 방식으로 구현 되어 있음 (업데이트 가능한 가중치 행렬 W이 있음)  
+* Linear 하는 이유 -> 가중치 행렬을 곱해서 attention score를 구하기 위해 (h_target^tgt (디코더 timestep에서의 히든 벡터), W)  
 #### decoder 부분 하다가 조금 막힘.
 
 ---
 
 #### 다음 주 만날 때까지
 
-* decoder 부분 + attention 부분 + generator 부분 공부 (개념 이해 + 코드 이해)
-* 코드 돌릴 수 있는 만큼 시도해보기. 
-* 전체적으로 이해 안가는 부분을 정리해와서 물어보기
+* decoder 부분 + attention 부분 + generator 부분 공부 (개념 이해 + 코드 이해)  
+* 코드 돌릴 수 있는 만큼 시도해보기.   
+* 전체적으로 이해 안가는 부분을 정리해와서 물어보기  
