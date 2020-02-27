@@ -48,6 +48,8 @@ word2vec은 skip-gram 기반. 중심 벡터가 더 많이 조회되는 것이 sk
 * Linear 하는 이유 -> 가중치 행렬을 곱해서 attention score를 구하기 위해 (h_target^tgt (디코더 timestep에서의 히든 벡터), W)  
 #### decoder 부분 하다가 조금 막힘.
 
+
+![](https://blobs.gitbook.com/assets%2F-LFzjkZt6ljMBd4YGVCn%2F-LX4NCwvtTXyg_vzXhF0%2F-LX4NFi6LreOTrZ3dcWF%2F10-03-01.png?generation=1548425967953999&alt=media)
 ---
 
 #### 다음 주 만날 때까지
