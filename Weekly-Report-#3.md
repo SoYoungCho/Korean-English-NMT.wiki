@@ -55,5 +55,6 @@ word2vec은 skip-gram 기반. 중심 벡터가 더 많이 조회되는 것이 sk
 #### 다음 주 만날 때까지
 
 * decoder 부분 + attention 부분 + generator 부분 공부 (개념 이해 + 코드 이해)  
+[kh-kim 님의 설명 조금 참조는 여기](https://kh-kim.gitbook.io/natural-language-processing-with-pytorch/00-cover-9/03-attention)  
 * 코드 돌릴 수 있는 만큼 시도해보기.   
 * 전체적으로 이해 안가는 부분을 정리해와서 물어보기  
