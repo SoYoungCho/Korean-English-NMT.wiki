@@ -42,6 +42,8 @@ word2vec은 skip-gram 기반. 중심 벡터가 더 많이 조회되는 것이 sk
 그런데 우리는 그냥 쓸 까 함.
 
 #### encoder 부분 코드 이해 함.   
+* pack 하는 부분 이해함. (flatten 하면서 불필요한 패딩 0을 계산하지 않게 됨.)  
+
 #### attention 부분에서는 dot product 가 아니라 general 방식으로 구현 되어 있음 (업데이트 가능한 가중치 행렬 W이 있음)  
 * Linear 하는 이유 -> 가중치 행렬을 곱해서 attention score를 구하기 위해 (h_target^tgt (디코더 timestep에서의 히든 벡터), W)  
 #### decoder 부분 하다가 조금 막힘.
