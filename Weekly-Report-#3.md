@@ -58,3 +58,21 @@ word2vec은 skip-gram 기반. 중심 벡터가 더 많이 조회되는 것이 sk
 [kh-kim 님의 설명 조금 참조는 여기](https://kh-kim.gitbook.io/natural-language-processing-with-pytorch/00-cover-9/03-attention)  
 * 코드 돌릴 수 있는 만큼 시도해보기.   
 * 전체적으로 이해 안가는 부분을 정리해와서 물어보기  
+
+## 2월 29일 (소영)
+
+* kh-kim 님 코드 최대한 돌리려 시도  
+* argparser 부분 -> easydict 라이브러리로 해결  
+
+* 코드 돌리던 중 이상한 점 발견 : dataloader.py - class TranslationDataset - src파일, trg파일 열어 한 줄씩 불러오는 과정에서
+찍어보니 한글, 영어 줄이 대응되지 않았음.
+
+  + 한영 문장 비교한 결과,  
+    + 어떤 영어 문장들은 한글 문장에는 없는 내용을 포함해 또 다른 문장이 추가 번역 되어있음.
+    (ex) 안녕! -> Hi! What's your name?  
+    + 어떤 문장들에는 줄바꿈 기능이 들어가 여러 문장으로 분리되어 인식됨. (아래 사진)  
+    ![](https://postfiles.pstatic.net/MjAyMDAzMDFfMTgx/MDAxNTgzMDEzOTMyNzA5.43igx_Fe61p7AZOBC2_tckX7HJoOvH5PldpyVH9h1esg.QfxWwvZ_h6mDEc3nUDch69UcQcF_cI0nL8a82rVkJMsg.PNG.wazoskee/image.png?type=w773)
+    + 한글 문장도 마찬가지.
+  * = 결과적으로 줄이 많이 밀리게 된 것..
+
+
