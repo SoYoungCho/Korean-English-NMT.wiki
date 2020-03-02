@@ -1,0 +1,17 @@
+# 3월 1째 주 (코로나 확진자 4212명..)
+
+## 3월 2일 (월)
+
+* 오늘 한 것
+  * affine 계층이 무엇인지 알게 되었다. (클래스 개수로 벡터 크기 변환해주는 것)  
+  * mask 기능을 알게 되었다. (패딩되는 부분 체크하여 0으로 보내려고..)  
+  * Search와 BeamSearch 는 나중에 하자...  
+  * seq2seq 파일을 분리했다. - encoder, decoder(generator 포함), seqseq, attentiond으로    
+  * train.py, trainer.py에 대해 공부해서 어떻게 적용할지..  
+  * trainer 왜 이렇게 많지? 개 빡ㅈ친다  
+
+* 목요일까지 할 것  
+  * trainer.py 공부해오기  
+  * 맡은 부분 공부해오기 (dual_trainer 2명, lm_trainer, rl_trainer, rnnlm)  
+  * train 과정에 대한 전반적 흐름 공부해오기.  
+  * main 어떻게 짤건지고민 해오기 main에 따라 코드가 달라질듯.  
