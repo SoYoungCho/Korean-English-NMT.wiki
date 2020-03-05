@@ -8,7 +8,7 @@
   * Search와 BeamSearch 는 나중에 하자...  
   * seq2seq 파일을 분리했다. - encoder, decoder(generator 포함), seqseq, attention으로    
   * train.py, trainer.py에 대해 공부해서 어떻게 적용할지..  
-  * trainer 왜 이렇게 많지? 개 빡ㅈ친다  
+  * trainer 왜 이렇게 많지?  
 
 * 목요일까지 할 것  
   * trainer.py 공부해오기  
@@ -22,13 +22,13 @@
 * 우리가 trainer를 짜보자.(?)
 
 
-* trainer.py를 상속받아서 만들어진게 lm_trainer, rl_trainer인 것 같다. 그래서 셋 중 하나 사용하면 되지 않을까?  
-  + 그래서 lm_trainer.py를 사용하기로 함..
+* trainer.py를 상속받아서 만들어진게 lm_trainer, rl_trainer인 것 같다. 그래서 셋 중 하나 사용하면 되지 않을까?    
+  + 그래서 lm_trainer.py를 사용하기로 함..  
 
 
-rnn : 입력과 출력을 sequence 단위로 
-rnnlm : 입력 단어로 출력 단어를 예측.
-그래서 우리 기계번역에서 학습할 때는 rnnlm으로 학습하고, 예측할 때는 seq2seq 쓰는건가?  
+rnn : 입력과 출력을 sequence 단위로   
+rnnlm : 입력 단어로 출력 단어를 예측.  
+그래서 우리 기계번역에서 학습할 때는 rnnlm으로 학습하고, 예측할 때는 seq2seq 쓰는건가?    
 
 ---
 
