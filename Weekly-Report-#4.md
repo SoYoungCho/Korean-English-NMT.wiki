@@ -31,7 +31,7 @@ rnnlm : 입력 단어로 출력 단어를 예측.
 그래서 우리 기계번역에서 학습할 때는 rnnlm으로 학습하고, 예측할 때는 seq2seq 쓰는건가?    
 lm_trainer : Seq2Seq 적용 x   
 dual_trainer : Seq2Seq 적용 o  
-출력했을 때, Encoder-Decoder-Attention-Decoder- ... -Decoder-Attention-Generator
+출력했을 때, Encoder-Decoder-Attention-Decoder- ... -Decoder-Attention-Generator 반복 확인 
 
 ---
 
