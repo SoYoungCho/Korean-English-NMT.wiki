@@ -14,8 +14,21 @@
 
 ---
 
-### 다음 주 까지
+### 다음 만날 때 까지
 
 * 리얼셀러 , GPU 서버 이야기 마치기 (최대한 빨리 서버로 돌려보아야 우리가 잘 하고 있는지 아닌지 알 수 있을듯)
 * 특수기호, 외국어, 숫자 어떻게 처리하는 것이 좋을지 고민해오기.
 
+---
+
+EPOCH 2
+
+![](https://postfiles.pstatic.net/MjAyMDAzMjVfMjM1/MDAxNTg1MTAzNzMyMDgw.9tF5Eehiu7D15C_JU38qPQESXyAGr3MizjgM64SL6pQg.cbPfXTCgcv5HE-fyRxHO0cnRDfWZ4qb0CQYbz6KakC0g.PNG.wazoskee/image.png?type=w773)
+
+EPOCH 3
+
+![](https://postfiles.pstatic.net/MjAyMDAzMjVfMTUx/MDAxNTg1MTAzNzIzMjk4.JDntWxoGX-T_qRp5WVqtAazkzvxdW-34kk1LDA0npCMg.eRNpWq_l8uw7V6yvJZ2DA3GeFRM33rpXITlo2iWsbgUg.PNG.wazoskee/image.png?type=w773)
+
+데이터셋 : sample data  
+learning rate : 0.0003  
+tokenizer : 조사 tag 제거  
