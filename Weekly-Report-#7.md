@@ -32,3 +32,8 @@ EPOCH 3
 데이터셋 : sample data  
 learning rate : 0.0003  
 tokenizer : 조사 tag 제거  
+
+--
+
+## 3월 26일 (목요일)
+
